@@ -2,6 +2,8 @@
 
 Tarayıcı tabanlı, sunucusuz çalışan bir okul yönetim uygulaması. Öğrenci kayıtlarından haftalık ders programına, not ve devamsızlık takibinden raporlamaya kadar temel okul işlerini tek ekranda toplar.
 
+**Canlı demo:** https://iemiragrbas.github.io/okul-kayit-sistemi/
+
 > Veriler `localStorage` üzerinde saklanır. Uygulama GitHub Pages üzerinde doğrudan çalışır; kurulum veya sunucu gerekmez.
 
 ## Özellikler
