@@ -1,0 +1,11 @@
+{
+  "name": "okul-kayit-sistemi",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tarayıcı tabanlı okul kayıt, ders programı, not ve devamsızlık yönetim sistemi",
+  "scripts": {
+    "check": "node --check js/app.js && node --check js/db.js && node --check js/store.js && node --check js/utils.js && node --check js/ui.js && node --check js/demo.js && node --check js/modules/dashboard.js && node --check js/modules/students.js && node --check js/modules/classes.js && node --check js/modules/courses.js && node --check js/modules/teachers.js && node --check js/modules/schedule.js && node --check js/modules/grades.js && node --check js/modules/attendance.js && node --check js/modules/reports.js && node --check js/modules/users.js && node --check js/modules/settings.js",
+    "serve": "python -m http.server 8080"
+  }
+}
