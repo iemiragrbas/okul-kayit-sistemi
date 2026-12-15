@@ -1,5 +1,8 @@
 # Okul Kayıt Sistemi
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://iemiragrbas.github.io/okul-kayit-sistemi/)
+
 Tarayıcı tabanlı, sunucusuz çalışan bir okul yönetim uygulaması. Öğrenci kayıtlarından haftalık ders programına, not ve devamsızlık takibinden raporlamaya kadar temel okul işlerini tek ekranda toplar.
 
 **Canlı demo:** https://iemiragrbas.github.io/okul-kayit-sistemi/
@@ -86,4 +89,4 @@ js/
 
 ## Lisans
 
-Bu proje eğitim amacıyla geliştirilmiştir.
+Bu proje [MIT Lisansı](LICENSE) altında yayımlanmıştır.
