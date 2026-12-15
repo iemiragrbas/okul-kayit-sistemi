@@ -89,4 +89,8 @@ js/
 
 ## Lisans
 
-Bu proje [MIT Lisansı](LICENSE) altında yayımlanmıştır.
+Bu proje **MIT Lisansı** ile lisanslanmıştır. Lisansın tam metni için [LICENSE](LICENSE) dosyasına bakın.
+
+Copyright (c) 2026 iemiragrbas
+
+MIT Lisansı; kodu kullanma, kopyalama, değiştirme, birleştirme, yayımlama, dağıtma, alt lisanslama ve satma haklarını verir. Tek koşul, telif hakkı bildirimi ve lisans metninin kopyalarda korunmasıdır. Yazılım, lisans metninde belirtildiği üzere garanti olmaksızın sunulur.
